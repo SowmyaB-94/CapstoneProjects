@@ -20,7 +20,7 @@ import utility.Utility;
 public class LoginorhmTest {
 
 	public static WebDriver driver;
-	String fpath = "C:\\Users\\shrav\\OneDrive\\Desktop\\LoginData.xlsx";
+	String fpath = "C:\\Users\\Admin\\Desktop\\LoginData.xlsx";
 	File file;
 	FileInputStream fis;
 	XSSFWorkbook wb;
